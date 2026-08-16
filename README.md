@@ -104,7 +104,7 @@ This project demonstrates the use of:
 
 ## 👨‍💻 Author
 
-**Naveed Abbas**
+**Farhan ALi**
 
 ## 📜 Task
 
